@@ -18,7 +18,7 @@ public sealed record MacUpdate(
 /// </summary>
 public static class MacLauncherUpdater
 {
-    public const string Repo = "JzM1ckey/AmericasLauncher-MacOS";
+    public const string Repo = "MaheshGit31/AmericasLauncher-MacOS";
     public const string ReleasesApi = "https://api.github.com/repos/" + Repo + "/releases?per_page=30";
     /// <summary>The release GitHub marks Latest. The releases list can leave a new release out for a while after
     /// it is published (mac-2.0.9 was missing from it, while /releases/latest already returned it), so the
